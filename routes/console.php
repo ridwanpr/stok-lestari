@@ -9,4 +9,6 @@ Artisan::command('inspire', function () {
     $this->comment(Inspiring::quote());
 })->purpose('Display an inspiring quote');
 
-Schedule::command(ExpireBatchesCommand::class)->daily();
+Schedule::command(ExpireBatchesCommand::class)
+    ->daily()
+    ->timezone('Asia/Jakarta');
